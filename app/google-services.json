@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1055092398134",
+    "project_id": "basic-growth-6fd4a",
+    "storage_bucket": "basic-growth-6fd4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1055092398134:android:48781b8b292dcf6d97e097",
+        "android_client_info": {
+          "package_name": "com.example.basicgrowth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsUwVxMCXEm3hnfFj7up7eq1sh1GEU9Ms"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
