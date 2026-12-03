@@ -31,6 +31,8 @@ public class RegisterActivity extends AppCompatActivity {
         registerPasswordEditText = findViewById(R.id.registerPasswordEditText);
         confirmPasswordEditText = findViewById(R.id.confirmPasswordEditText);
         registerButton = findViewById(R.id.registerButton);
+        PasswordToggle.attach(registerPasswordEditText);
+        PasswordToggle.attach(confirmPasswordEditText);
         loginRedirectText = findViewById(R.id.loginRedirectText);
 
         registerButton.setOnClickListener(v -> createAccount());

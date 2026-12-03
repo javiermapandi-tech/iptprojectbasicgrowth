@@ -29,9 +29,16 @@ public class MainActivity extends AppCompatActivity {
 
         mAuth = FirebaseAuth.getInstance();
 
+        // Already signed in: go straight to the app
+        if (mAuth.getCurrentUser() != null) {
+            goToApp();
+            return;
+        }
+
         usernameEditText = findViewById(R.id.usernameEditText);
         passwordEditText = findViewById(R.id.passwordEditText);
         loginButton = findViewById(R.id.loginButton);
+        PasswordToggle.attach(passwordEditText);
         forgotPasswordText = findViewById(R.id.forgotPasswordText);
         signUpText = findViewById(R.id.signUpText);
 
@@ -92,6 +99,7 @@ public class MainActivity extends AppCompatActivity {
                                 "Sign in successful! Welcome back.",
                                 Toast.LENGTH_SHORT
                         ).show();
+                        goToApp();
                     } else {
                         passwordEditText.setError("Incorrect password or email");
                         passwordEditText.requestFocus();
@@ -102,5 +110,12 @@ public class MainActivity extends AppCompatActivity {
                         ).show();
                     }
                 });
+    }
+
+    private void goToApp() {
+        Intent intent = new Intent(MainActivity.this, AppActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+        startActivity(intent);
+        finish();
     }
 }
