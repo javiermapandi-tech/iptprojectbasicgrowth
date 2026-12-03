@@ -1,7 +1,4 @@
 # Basic Growth — Android
-
-Native Android version of Basic Growth, based on the supplied web application and Figma reference.
-
 ## Features
 - Firebase Authentication: sign in, registration, password reset, and sign out
 - Home dashboard with muscle-group selection and exercise recommendations
